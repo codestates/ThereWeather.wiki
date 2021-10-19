@@ -1,5 +1,5 @@
 - [홈](https://github.com/codestates/ThereWeather/wiki) 
-  - Worklog
+  - [Worklog](https://github.com/codestates/ThereWeather/wiki/Team#worklog)
   - [Team Rule](https://github.com/codestates/ThereWeather/wiki/Team)
 - 기획
   - [Requirements](https://github.com/codestates/ThereWeather/wiki/Requirements)
