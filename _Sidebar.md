@@ -8,4 +8,5 @@
   - [API Document](https://github.com/codestates/ThereWeather/wiki/API-Document)
   - [Final App Screen](https://github.com/codestates/ThereWeather/wiki/Final-App-Screen)
   - [Wireframe](https://github.com/codestates/ThereWeather/wiki/Wireframe)
+  - [Flow Chart](https://github.com/codestates/ThereWeather/wiki/Flow-Chart)
 
