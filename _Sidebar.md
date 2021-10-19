@@ -4,6 +4,6 @@
 - 기획
   - [Requirements](https://github.com/codestates/ThereWeather/wiki/Requirements)
   - [Prototype](https://github.com/codestates/ThereWeather/wiki/Prototype)
-  - [DB Schema](https://github.com/codestates/ThereWeather/wiki/Prototype/DB-Schema)
-  - [API Document](https://github.com/codestates/ThereWeather/wiki/Prototype/API-Document)
-  - [Final App Screen](https://github.com/codestates/ThereWeather/wiki/Prototype/Final-App-Screen)
+  - [DB Schema](https://github.com/codestates/ThereWeather/wiki/DB-Schema)
+  - [API Document](https://github.com/codestates/ThereWeather/wiki/API-Document)
+  - [Final App Screen](https://github.com/codestates/ThereWeather/wiki/Final-App-Screen)
