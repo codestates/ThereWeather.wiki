@@ -1,7 +1,7 @@
 # 프로젝트 소개
 
 ## LOGO
-<div>Icons made by <a href="https://www.freepik.com" title="Freepik">Freepik</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a></div>
+https://cdn-icons-png.flaticon.com/512/2204/2204346.png
 
 ## About
 - 기상청의 부정확한 날씨 예보를 대비하는 어플리케이션.
