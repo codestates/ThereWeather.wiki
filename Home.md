@@ -1,7 +1,7 @@
 # 프로젝트 소개
 
 ## LOGO
-![schema](https://cdn-icons-png.flaticon.com/512/2204/2204346.png)
+![schema](https://cdn-icons-png.flaticon.com/256/2204/2204346.png)
 
 ## About
 - 기상청의 부정확한 날씨 예보를 대비하는 어플리케이션.
