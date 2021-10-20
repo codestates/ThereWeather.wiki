@@ -5,9 +5,9 @@
   - [Requirements](https://github.com/codestates/ThereWeather/wiki/Requirements)
   - [Prototype](https://github.com/codestates/ThereWeather/wiki/Prototype)
   - [DB Schema](https://github.com/codestates/ThereWeather/wiki/DB-Schema)
-  - [UI Design](https://github.com/codestates/ThereWeather/wiki/UI-Design) --아직
+  - UI Design(아직)
   - [API Document](https://github.com/codestates/ThereWeather/wiki/API-Document)
-  - [Final App Screen](https://github.com/codestates/ThereWeather/wiki/Final-App-Screen)  --아직
+  - Final App Screen(아직)
   - [Wireframe](https://github.com/codestates/ThereWeather/wiki/Wireframe)
   - [Flow Chart](https://github.com/codestates/ThereWeather/wiki/Flow-Chart)
   - [Architecture](https://github.com/codestates/ThereWeather/wiki/Architecture)
