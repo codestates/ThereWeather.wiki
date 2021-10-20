@@ -94,7 +94,7 @@
   - status: `200`
     ```json
     {
-        "success logout"
+        "로그아웃이 완료되었습니다"
     }
     ```
 
