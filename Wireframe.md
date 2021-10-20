@@ -34,6 +34,9 @@
 ### Write - 게시물 쓰기
 ![write.js](https://user-images.githubusercontent.com/72483407/138018807-24089efc-e3f3-407c-8b79-380bb48b32c2.png)
 
+### 게시물 삭제 모달창
+![삭제확인모달](https://user-images.githubusercontent.com/72483407/138026769-3189852f-b5b5-4f01-8b43-53a56a04dc88.png)
+
 ### More - 사용자 설정
 ![more.js](https://user-images.githubusercontent.com/72483407/138019058-927be49c-9f6c-481b-bc78-ae7c47cab61a.png)
 
@@ -48,7 +51,6 @@
 
 ### 비밀번호 수정, 회원탈퇴
 ![비밀번호수정,회원탈퇴](https://user-images.githubusercontent.com/72483407/138026558-00357c36-7efe-47d0-a756-fe3b0e8765ba.png)
-
 
 ### My Page - 마이페이지 조회 및 수정
 ![myPage](https://user-images.githubusercontent.com/72483407/138019604-38411e0f-6bb2-475b-8d56-3b9801f0da3d.png)
