@@ -2,7 +2,4 @@
 
 
 ## 모바일
-
-
-
-## PC
+### Landing Page
