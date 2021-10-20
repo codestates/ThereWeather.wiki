@@ -46,7 +46,7 @@
 ![login.js](https://user-images.githubusercontent.com/72483407/138019842-c3303610-abde-42e3-b8af-c3f2cc9104dc.png)
 
 ### 12 .Sign Up - 회원가입
-![signUp.js](https://user-images.githubusercontent.com/72483407/138020152-0c59fb80-ce98-48a4-bf8a-f53a797873b3.png)
+![회원가입](https://user-images.githubusercontent.com/72483407/138030360-7168018a-a97e-4d1a-8513-a2d740ae8ed2.png)
 
 ### 13. 비밀번호 수정, 회원탈퇴
 ![비밀번호수정,회원탈퇴](https://user-images.githubusercontent.com/72483407/138026558-00357c36-7efe-47d0-a756-fe3b0e8765ba.png)
