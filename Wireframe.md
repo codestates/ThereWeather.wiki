@@ -40,11 +40,15 @@
 ### Codi - 날씨에 따른 코디 추천
 ![codi.js](https://user-images.githubusercontent.com/72483407/138019266-a6fecb0c-b465-4b21-8b62-e8278d43c2cb.png)
 
-## Login - 로그인
+### Login - 로그인
 ![login.js](https://user-images.githubusercontent.com/72483407/138019842-c3303610-abde-42e3-b8af-c3f2cc9104dc.png)
 
-## Sign Up - 회원가입
+### Sign Up - 회원가입
 ![signUp.js](https://user-images.githubusercontent.com/72483407/138020152-0c59fb80-ce98-48a4-bf8a-f53a797873b3.png)
+
+### 비밀번호 수정, 회원탈퇴
+![비밀번호수정,회원탈퇴](https://user-images.githubusercontent.com/72483407/138026558-00357c36-7efe-47d0-a756-fe3b0e8765ba.png)
+
 
 ### My Page - 마이페이지 조회 및 수정
 ![myPage](https://user-images.githubusercontent.com/72483407/138019604-38411e0f-6bb2-475b-8d56-3b9801f0da3d.png)
