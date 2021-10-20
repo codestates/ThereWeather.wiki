@@ -13,7 +13,7 @@
 
 ### Contents Loading - 컨텐츠 나오기 전 로딩 페이지
 ![6](https://user-images.githubusercontent.com/72483407/138016723-c976ae28-f4cb-4a03-a7e8-34fa09e69a3d.png)
-- 1 홈
+- 1.홈
 - 2 관심 지역 날씨 정보 페이지
 - 3 지도
 - 4 게시물
