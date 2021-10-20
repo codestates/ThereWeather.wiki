@@ -373,8 +373,279 @@
 
 ## 회원 정보 수정
 
+### PUT /userinfo
+- 비밀번호를 제외한 회원 정보 수정
+- Parameters
+  - Header
+    - Authorization (required) : Access Token
+  - Body
+    - id (required)
+    - password
+    - nickName
+    - gender
+    - location
+    - userPhoto
+- Responses
+  - status: `201`
+    ```json
+    {
+        "id" : "id",
+        "nickName" : "nickName",
+        "gender" : "gender",
+        "location" : "location",
+    }
+    ```
+  - status: `400`
+    ```json
+    {
+        "bad request"
+    }
+    ```
+  - status: `401`
+    ```json
+    {
+        "로그인 상태가(토큰)이 유효하지 않습니다"
+    }
+    ```
+  - status: `409`
+    ```json
+    {
+    "중복인 정보가 있습니다"
+    }
+    ```
+  - status: `500`
+    ```json
+    {
+        "서버측 에러 입니다"
+    }
+    ```
+
+### PUT /userinfo/password
+- 비밀번호 수정
+- Parameters
+  - Header
+    - Authorization (required) : Access Token
+  - Body
+    - id (required)
+    - password (required)
+- Responses
+    - status: `201`
+      ```json
+      {
+          "id" : "id",
+          "userid" : "userid"
+      }
+      ```
+    - status: `400`
+      ```json
+        {
+            "bad request"
+        }
+      ```
+    - status: `401`
+      ```json
+      {
+         "로그인 상태가(토큰)이 유효하지 않습니다"
+      }
+    - status: `500`
+      ```json
+      {
+          "서버측 에러 입니다"
+      }
+      ```
+
+### PUT /userinfo/userphoto
+- 프로필 사진 변경
+- Parameters
+  - Header
+    - Authorization (required) : Access Token
+  - Body
+    - userPhoto(required)
+- Responses
+  - status: `201`
+    ```json
+    {
+        "id" : "id",
+        "userid" : "userid",
+        "userPhoto" : "userPhoto"
+    }
+    ```
+
+  - status: `400`
+    ```json
+    {
+        "bad request"
+    }
+    ```
+
+  - status: `401`
+    ```json
+    {
+        "로그인 상태가(토큰)이 유효하지 않습니다"
+    }
+    ```
+
+  - status: `500`
+    ```json
+    {
+        "서버측 에러 입니다"
+    }
+    ```
 
 ## 게시물 작성, 수정, 삭제
+
+### POST /postsend
+- 게시물 작성
+- Parameters
+  - Header
+    - Authorization (required) : Access Token
+  - Body
+    - postTitle (required)
+    - weather (required)
+​    - wind (required)
+​    - temp (required)
+​    - xLocation (required)
+​    - yLocation (required)
+​    - photo (required)
+    - postContent
+    - topId
+​    - bottomId
+- Responses
+  - status: `201`
+    ```json
+    {
+        "id" : "id",
+        "userId" : "userId",
+        "photo" : "photoImg",
+        "postTitle" : "postTitle",
+        "postContent" : "postContent",
+        "weather" : "weather",
+        "wind" : "wind",
+        "temp" : "temp",
+        "topId" : "topId",
+        "bottomId" : "bottomId",
+        "xLocation" : "xLocation",
+        "yLocation" : "yLocation",
+        "createdAt" : "createdAt",
+        "updatedAt" : "updatedAt" 
+    }
+    ```
+  - status: `400`
+    ```json
+    {
+        "bad request"
+    }
+    ```
+  - status: `401`
+    ```json
+    {
+        "로그인 상태가(토큰)이 유효하지 않습니다"
+    }
+    ```
+  - status: `500`
+    ```json
+    {
+        "서버측 에러 입니다"
+    }
+    ```
+
+### PUT /postedit
+- 게시물 수정
+- Parameters
+  - Header
+    - Authorization (required) : Access Token
+  - Body
+    - postTitle (required)
+​    - weather (required)
+​    - wind (required)
+​    - temp (required)
+​    - xLocation (required)
+​    - yLocation (required)
+​    - photo (required)
+​    - postContent
+​    - topId
+​    - bottomId
+​- Responses
+  - status: `201`
+    ```json
+    {
+        "id" : "id",
+        "userId" : "userId",
+        "photo" : "photo_img",
+        "postTitle" : "postTitle",
+        "postContent" : "postContent",
+        "weather" : "weather",
+        "wind" : "wind",
+        "temp" : "temp",
+        "topId" : "topId",
+        "bottomId" : "bottomId",
+        "xLocation" : "xLocation",
+        "yLocation" : "yLocation",
+        "createdAt" : "createdAt",
+        "updatedAt" : "updatedAt"
+    }
+    ```
+  - status: `400`
+    ```json
+    {
+        "bad request"
+    }
+    ```
+  - status: `401`
+    ```json
+    {
+        "로그인 상태가(토큰)이 유효하지 않습니다"
+    }
+    ```
+  - status: `500`
+    ```json
+    {
+        "서버측 에러 입니다"
+    }
+    ```
+
+### DELETE /deletePost
+- 게시물 삭제
+- Parameters
+  - Header
+    - Authorization (required) : Access Token
+- Responses
+  - status: `200`
+    ```json
+    {
+        "postid" : "post_id",   
+        "postphoto" : "postphoto", 
+        "postcontent" : "postcontent",
+        "postcontent": "postcontent",
+        "weather" : "weather",
+        "wind" : "wind",
+        "temp" : "temp",
+        "top_id" : "top_id",
+        "xLocation" : "xLocation",
+        "yLocation" : "yLocation"
+    }
+    ```
+  - status: `400`
+    ```json
+    {
+        "bad request"
+    }
+    ```
+  - status: `401`
+    ```json
+    {
+        "로그인 상태가(토큰)이 유효하지 않습니다"
+    }
+    ```
+  - status: `500`
+    ```json
+    {
+        "서버측 에러 입니다"
+    }
+    ```
+
+
+
 
 
 
