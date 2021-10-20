@@ -1,4 +1,4 @@
-# Prototype
+# Wireframe
 
 ## 모바일
 ### 1. Loading Page - 어플 접속 시 로딩 페이지
