@@ -500,16 +500,15 @@
   - Header
     - Authorization (required) : Access Token
   - Body
-    - postTitle (required)
-    - weather (required)
-​    - wind (required)
-​    - temp (required)
-​    - xLocation (required)
-​    - yLocation (required)
-​    - photo (required)
-    - postContent
-    - topId
-​    - bottomId
+    * postTitle (required)weather (required)
+    * wind (required)
+    * ​temp (required)
+    * ​xLocation (required)
+    * ​yLocation (required)
+    * ​photo (required)
+    * postContent
+    * topId
+    * ​bottomId
 - Responses
   - status: `201`
     ```json
@@ -555,16 +554,16 @@
   - Header
     - Authorization (required) : Access Token
   - Body
-    - postTitle (required)
-​    - weather (required)
-​    - wind (required)
-​    - temp (required)
-​    - xLocation (required)
-​    - yLocation (required)
-​    - photo (required)
-​    - postContent
-​    - topId
-​    - bottomId
+    * postTitle (required)
+    * weather (required)
+    * ​wind (required)
+    * ​temp (required)
+    * ​xLocation (required)
+    * ​yLocation (required)
+    * ​photo (required)
+    * ​postContent
+    * ​topId
+    * ​bottomId
 ​- Responses
   - status: `201`
     ```json
@@ -643,11 +642,3 @@
         "서버측 에러 입니다"
     }
     ```
-
-
-
-
-
-
-
-
