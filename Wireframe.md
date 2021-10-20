@@ -49,8 +49,8 @@
 ### My Page - 마이페이지 조회 및 수정
 ![myPage](https://user-images.githubusercontent.com/72483407/138019604-38411e0f-6bb2-475b-8d56-3b9801f0da3d.png)
 
-### My Post - 내가 쓴 게시물 목록, 게시물 조회
-![myPost.js](https://user-images.githubusercontent.com/72483407/138025588-7bcbfe6e-0ce7-4f7e-8c3a-f6e87d1b3279.png)
+### My Post - 사용자가 쓴 게시물 목록, 게시물 조회
+![myPost.js](https://user-images.githubusercontent.com/72483407/138025973-6164018f-d663-4318-8758-5ddc29e37583.png)
 ![코디가 없을때](https://user-images.githubusercontent.com/72483407/138025731-ec9c4ed5-a092-4c13-9db9-969cb5a79d26.png)
 ![코디가 있을때](https://user-images.githubusercontent.com/72483407/138025772-5a6231d0-f7fc-4be5-96c0-5c5e8c01c324.png)
 
