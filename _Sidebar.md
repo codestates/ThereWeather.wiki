@@ -3,11 +3,11 @@
   - [Team Rule](https://github.com/codestates/ThereWeather/wiki/Team)
 - 기획
   - [Requirements](https://github.com/codestates/ThereWeather/wiki/Requirements)
-  - [Prototype](https://github.com/codestates/ThereWeather/wiki/Prototype) --아직
+  - [Prototype](https://github.com/codestates/ThereWeather/wiki/Prototype)
   - [DB Schema](https://github.com/codestates/ThereWeather/wiki/DB-Schema)
   - [UI Design](https://github.com/codestates/ThereWeather/wiki/UI-Design) --아직
   - [API Document](https://github.com/codestates/ThereWeather/wiki/API-Document)
   - [Final App Screen](https://github.com/codestates/ThereWeather/wiki/Final-App-Screen)  --아직
-  - [Wireframe](https://github.com/codestates/ThereWeather/wiki/Wireframe)  -아직
+  - [Wireframe](https://github.com/codestates/ThereWeather/wiki/Wireframe)
   - [Flow Chart](https://github.com/codestates/ThereWeather/wiki/Flow-Chart)
 
