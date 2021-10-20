@@ -2,12 +2,12 @@
 
 
 ## 모바일
-### Loading Page
+### Loading Page - 로딩 페이지
 ![1](https://user-images.githubusercontent.com/72483407/138014558-33432fb2-2aae-4fbd-865d-f44ce32d0a12.png)
-로딩 페이지
-### First Page
+
+### First Page - 화면 스크롤하면 나오는 페이지
 ![2](https://user-images.githubusercontent.com/72483407/138014689-012e319f-91b4-4f5a-b19d-b3562b281750.png)
 ![3](https://user-images.githubusercontent.com/72483407/138014912-e48f533b-f675-4624-9e34-06ffc1924f32.png)
 ![4](https://user-images.githubusercontent.com/72483407/138014988-a8d26f20-cb38-4896-b79e-a97b86ec7432.png)
 ![5](https://user-images.githubusercontent.com/72483407/138015191-3b9a93ec-e41e-42a1-9d41-0c96395049a2.png)
-화면 스크롤하면 나오는 페이지
+
