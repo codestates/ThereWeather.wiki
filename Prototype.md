@@ -10,3 +10,7 @@
 ![image](https://user-images.githubusercontent.com/79859412/138013979-46c21103-0604-4ace-bed6-655f10904670.png)
 ### 3. 페이지 로딩중 화면
 ![image](https://user-images.githubusercontent.com/79859412/138014505-4d714475-0941-4725-a8dd-0fa933066495.png)
+### 4. 홈 화면
+![image](https://user-images.githubusercontent.com/79859412/138014882-c3c30cec-b1dc-4d3e-8eb3-a580cd22334d.png)
+### 5. 북마크
+![image](https://user-images.githubusercontent.com/79859412/138015476-1bc3c109-2453-4894-b5f6-1fd04bced12c.png)
