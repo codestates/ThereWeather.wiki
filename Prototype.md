@@ -14,3 +14,10 @@
 ![image](https://user-images.githubusercontent.com/79859412/138014882-c3c30cec-b1dc-4d3e-8eb3-a580cd22334d.png)
 ### 5. 북마크
 ![image](https://user-images.githubusercontent.com/79859412/138015476-1bc3c109-2453-4894-b5f6-1fd04bced12c.png)
+### 6. 지도
+![image](https://user-images.githubusercontent.com/79859412/138016527-b0fe819d-6f82-435c-8d8a-7b0774b54016.png)
+### 7. 예보글 쓰기
+![image](https://user-images.githubusercontent.com/79859412/138016740-cee79d9c-6954-4b58-ae0d-b5f2d3847430.png)
+### 8. 더보기 페이지
+![image](https://user-images.githubusercontent.com/79859412/138016860-7ea9ed1a-1146-4db5-8c97-2376a1d64f87.png)
+
