@@ -10,4 +10,5 @@
   - [Final App Screen](https://github.com/codestates/ThereWeather/wiki/Final-App-Screen)  --아직
   - [Wireframe](https://github.com/codestates/ThereWeather/wiki/Wireframe)
   - [Flow Chart](https://github.com/codestates/ThereWeather/wiki/Flow-Chart)
+  - [Architecture](https://github.com/codestates/ThereWeather/wiki/Architecture)
 
