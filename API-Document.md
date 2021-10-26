@@ -235,6 +235,42 @@
     }
     ```
 
+### GET /read_post
+- post 읽기
+- Request
+  - Body
+    - user_id (string)
+  - Header
+    - Authorization (required) : Access Token
+
+
+- Response
+  - status: `200`
+    ```json
+    {
+        "id" : "id",
+        "user_id" : "user_id"   
+    }
+    ```
+  - status: `400`
+    ```json
+    {
+        "bad request"
+    }
+    ```
+  - status: `401`
+    ```json
+    {
+        "로그인 상태가(토큰)이 유효하지 않습니다"
+    }
+    ```
+  - status: `500`
+    ```json
+    {
+        "서버측 에러 입니다"
+    }
+    ```
+
 
 ### GET /bookmark
 - 즐겨찾기 누른 게시물
