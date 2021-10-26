@@ -12,7 +12,7 @@
       - nickName (required)
       - gender (required)
       - location (required)
-      - userPhoto (required)
+      - user_photo (required)
 - Response
   - status: `201`
     ```json
@@ -22,7 +22,7 @@
           "nickName" : "nickName",
           "gender" : "gender",
           "location" : "location",
-          "userPhoto" : "userPhoto"
+          "user_photo" : "user_photo"
       }
     ```
   - status: `400`
@@ -61,7 +61,7 @@
       "nickname" : "nickname",
       "gender" : "gender",
       "location" : "location", 
-      "userphoto" : "userphoto",
+      "user_photo" : "user_photo",
       "createdAt" : "createdAt", 
       "updatedAt" : "updatedAt"
     }
@@ -166,7 +166,7 @@
         "id" : "id",
         "userId" : "userId",
         "nickname" : "nickname",
-        "userPhoto" : "userPhoto",
+        "user_photo" : "user_photo",
         "gender" : "gender",
         "location" : "location",
         "postphoto" : "postphoto"
@@ -308,7 +308,7 @@
         "id" : "id",
         "userId" : "userId",
         "nickname" : "nickname",
-        "userPhoto" : "userPhoto",
+        "user_photo" : "user_photo",
         "gender" : "gender",
         "location" : "location",
         "postphoto" : "postphoto"
@@ -346,7 +346,7 @@
         "id" : "id",
         "userId" : "userId",
         "nickname" : "nickname",
-        "userPhoto" : "userPhoto",
+        "user_photo" : "user_photo",
         "gender" : "gender",
         "location" : "location",
         "postphoto" : "postphoto"
@@ -373,7 +373,7 @@
 
 ## 회원 정보 수정
 
-### PUT /userinfo
+### PUT /user_info
 - 비밀번호를 제외한 회원 정보 수정
 - Parameters
   - Header
@@ -384,7 +384,7 @@
     - nickName
     - gender
     - location
-    - userPhoto
+    - user_photo
 - Responses
   - status: `201`
     ```json
@@ -454,20 +454,20 @@
       }
       ```
 
-### PUT /userinfo/userphoto
+### PUT /user_info/user_photo
 - 프로필 사진 변경
 - Parameters
   - Header
     - Authorization (required) : Access Token
   - Body
-    - userPhoto(required)
+    - user_photo(required)
 - Responses
   - status: `201`
     ```json
     {
         "id" : "id",
         "userid" : "userid",
-        "userPhoto" : "userPhoto"
+        "user_photo" : "user_photo"
     }
     ```
 
@@ -494,7 +494,7 @@
 
 ## 게시물 작성, 수정, 삭제
 
-### POST /postsend
+### POST /post
 - 게시물 작성
 - Parameters
   - Header
@@ -548,7 +548,7 @@
     }
     ```
 
-### PUT /postedit
+### PUT /edit_post
 - 게시물 수정
 - Parameters
   - Header
@@ -603,7 +603,7 @@
     }
     ```
 
-### DELETE /deletePost
+### DELETE /delete_post
 - 게시물 삭제
 - Parameters
   - Header
