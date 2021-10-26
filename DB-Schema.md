@@ -1,3 +1,3 @@
 # DB Schema
 
-![schema](https://ifh.cc/g/RTcIhE.jpg)
+![schema](https://ifh.cc/g/DwOnjD.jpg)
