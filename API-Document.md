@@ -386,12 +386,12 @@
   - Header
     - Authorization (required) : Access Token
   - Body
-    - id (required)
-    - password
-    - nickName
-    - gender
-    - location
-    - user_photo
+    - id (string)
+    - password (string)
+    - nickName (string)
+    - gender (integer)
+    - location (string)
+    - user_photo (string)
 - Responses
   - status: `201`
     ```json
@@ -433,14 +433,14 @@
   - Header
     - Authorization (required) : Access Token
   - Body
-    - id (required)
-    - password (required)
+    - id (string)
+    - password (string)
 - Responses
     - status: `201`
       ```json
       {
           "id" : "id",
-          "userid" : "userid"
+          "user_id" : "user_id"
       }
       ```
     - status: `400`
@@ -467,13 +467,13 @@
   - Header
     - Authorization (required) : Access Token
   - Body
-    - user_photo(required)
+    - user_photo(string)
 - Responses
   - status: `201`
     ```json
     {
         "id" : "id",
-        "userid" : "userid",
+        "user_id" : "user_id",
         "user_photo" : "user_photo"
     }
     ```
@@ -507,15 +507,16 @@
   - Header
     - Authorization (required) : Access Token
   - Body
-    * postTitle (required)weather (required)
-    * wind (required)
-    * ​temp (required)
-    * ​xLocation (required)
-    * ​yLocation (required)
-    * ​photo (required)
-    * postContent
-    * topId
-    * ​bottomId
+    * post_title (string)
+    * weather (string)
+    * wind (string)
+    * ​temp (string)
+    * ​xLocation (string)
+    * ​yLocation (string)
+    * ​photo (string)
+    * post_content (string)
+    * top_id (integer)
+    * ​bottom_id (integer)
 - Responses
   - status: `201`
     ```json
@@ -523,8 +524,8 @@
         "id" : "id",
         "userId" : "userId",
         "photo" : "photoImg",
-        "postTitle" : "postTitle",
-        "postContent" : "postContent",
+        "post_title" : "post_title",
+        "post_content" : "post_content",
         "weather" : "weather",
         "wind" : "wind",
         "temp" : "temp",
@@ -561,14 +562,14 @@
   - Header
     - Authorization (required) : Access Token
   - Body
-    * postTitle (required)
-    * weather (required)
-    * ​wind (required)
-    * ​temp (required)
-    * ​xLocation (required)
-    * ​yLocation (required)
-    * ​photo (required)
-    * ​postContent
+    * post_title (string)
+    * weather (string)
+    * ​wind (string)
+    * ​temp (string)
+    * ​xLocation (string)
+    * ​yLocation (string)
+    * ​photo (string)
+    * ​post_content
     * ​topId
     * ​bottomId
 ​- Responses
@@ -578,8 +579,8 @@
         "id" : "id",
         "userId" : "userId",
         "photo" : "photo_img",
-        "postTitle" : "postTitle",
-        "postContent" : "postContent",
+        "post_title" : "post_title",
+        "post_content" : "post_content",
         "weather" : "weather",
         "wind" : "wind",
         "temp" : "temp",
@@ -619,10 +620,10 @@
   - status: `200`
     ```json
     {
-        "postid" : "post_id",   
-        "postphoto" : "postphoto", 
-        "postcontent" : "postcontent",
-        "postcontent": "postcontent",
+        "post_id" : "post_id",   
+        "post_photo" : "post_photo", 
+        "post_content" : "post_content",
+        "post_content": "post_content",
         "weather" : "weather",
         "wind" : "wind",
         "temp" : "temp",
