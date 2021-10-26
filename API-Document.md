@@ -7,18 +7,18 @@
 - 회원가입
 - Parameters
     - Body
-      - id (required)
-      - password (required)
-      - nickName (required)
-      - gender (required)
-      - location (required)
-      - user_photo (required)
+      - id (string)
+      - password (string)
+      - nickName (string)
+      - gender (integer)
+      - location (string)
+      - user_photo (string)
 - Response
   - status: `201`
     ```json
       {
           "id" : "id",
-          "userid" : "userid",
+          "user_id" : "user_id",
           "nickName" : "nickName",
           "gender" : "gender",
           "location" : "location",
@@ -50,6 +50,13 @@
 ### POST /login
 - 로그인
 - Parameters
+    - Body
+      - id (string)
+      - userId (string)
+      - nickName (string)
+      - gender (integer)
+      - location (string)
+      - user_photo (string)
   - Header
     - Authorization (required) : Access Token
 - Response
@@ -58,7 +65,7 @@
     {
       "id" : "pk", 
       "userId" : "userId",
-      "nickname" : "nickname",
+      "nickName" : "nickName",
       "gender" : "gender",
       "location" : "location", 
       "user_photo" : "user_photo",
@@ -165,7 +172,7 @@
     {
         "id" : "id",
         "userId" : "userId",
-        "nickname" : "nickname",
+        "nickName" : "nickName",
         "user_photo" : "user_photo",
         "gender" : "gender",
         "location" : "location",
@@ -269,7 +276,7 @@
     {
         "id" : "id",
         "userId" : "userId",
-        "nickname" : "nickname",
+        "nickName" : "nickName",
         "user_photo" : "user_photo",
         "gender" : "gender",
         "location" : "location",
@@ -307,7 +314,7 @@
     {
         "id" : "id",
         "userId" : "userId",
-        "nickname" : "nickname",
+        "nickName" : "nickName",
         "user_photo" : "user_photo",
         "gender" : "gender",
         "location" : "location",
@@ -345,7 +352,7 @@
     {
         "id" : "id",
         "userId" : "userId",
-        "nickname" : "nickname",
+        "nickName" : "nickName",
         "user_photo" : "user_photo",
         "gender" : "gender",
         "location" : "location",
