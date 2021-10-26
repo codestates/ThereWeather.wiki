@@ -120,7 +120,7 @@
     ```
 
 
-### DELETE /removeUser
+### DELETE /remove_user
 - 탈퇴
 - Parameters
   - Header
