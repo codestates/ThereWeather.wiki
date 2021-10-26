@@ -270,7 +270,7 @@
         "id" : "id",
         "userId" : "userId",
         "nickname" : "nickname",
-        "userPhoto" : "userPhoto",
+        "user_photo" : "user_photo",
         "gender" : "gender",
         "location" : "location",
         "postphoto" : "postphoto"
