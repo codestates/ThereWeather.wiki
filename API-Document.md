@@ -420,7 +420,7 @@
     }
     ```
 
-### PUT /userinfo/password
+### PUT /user_info/password
 - 비밀번호 수정
 - Parameters
   - Header
