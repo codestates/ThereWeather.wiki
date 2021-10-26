@@ -5,9 +5,9 @@
 ## 회원가입, 로그인, 로그아웃, 탈퇴
 ### POST /signup
 - 회원가입
-- Parameters
+- Request
     - Body
-      - id (string)
+      - usesr_id (string)
       - password (string)
       - nickName (string)
       - gender (integer)
@@ -19,6 +19,7 @@
       {
           "id" : "id",
           "user_id" : "user_id",
+          "password" : "password",
           "nickName" : "nickName",
           "gender" : "gender",
           "location" : "location",
@@ -49,22 +50,19 @@
 
 ### POST /login
 - 로그인
-- Parameters
+- Request
     - Body
-      - id (string)
-      - userId (string)
-      - nickName (string)
-      - gender (integer)
-      - location (string)
-      - user_photo (string)
-  - Header
-    - Authorization (required) : Access Token
+      - user_id (string)
+      - password (string)
+   - Header
+      - Authorization (required) : Access Token
+
 - Response
   - status: `201`
     ```json
     {
       "id" : "pk", 
-      "userId" : "userId",
+      "user_id" : "user_id",
       "nickName" : "nickName",
       "gender" : "gender",
       "location" : "location", 
@@ -94,9 +92,12 @@
 
 ### POST /signout
 - 로그아웃
-- Parameters
+- Request
+  - Body
+     - user_id (string)
   - Header
     - Authorization(required) : Access Token
+
 - Response
   - status: `200`
     ```json
@@ -129,9 +130,12 @@
 
 ### DELETE /remove_user
 - 탈퇴
-- Parameters
+- Request
+  - Body
+    - user_id (string)
   - Header
     - Authorization(required) : Access Token
+
 - Response
   - status: `200`
     ```json
@@ -163,9 +167,12 @@
 ## 회원 정보 조회
 ### GET /mypage
 - 마이페이지
-- Parameters
+- Request
+  - Body
+    - user_id (string)
   - Header
     - Authorization (required) : Access Token
+
 - Response
   - status: `200`
     ```json
@@ -195,9 +202,12 @@
 
 ### GET /home
 - 메인페이지
-- Parameters
+- Request
+  - Body
+    - user_id (string)
   - Header
     - Authorization (required) : Access Token
+
 - Response
   - status: `200`
     ```json
@@ -228,15 +238,18 @@
 
 ### GET /bookmark
 - 즐겨찾기 누른 게시물
-- Parameters
+- Request
+  - Body
+    - user_id (string)
   - Header
     - Authorization (required) : Access Token
+
 - Response
   - status: `200`
     ```json
     {
         "id" : "id",
-        "userId" : "userId",
+        "user_id" : "user_id",
         "location" : "location",
         "postphoto" : "postphoto",
         "weather" : "weather",
@@ -267,15 +280,18 @@
 
 ### GET /map
 - 지도
-- Parameters
+- Request
+  - Body
+    - user_id (string)
   - Header
     - Authorization (required) : Access Token
+
 - Response
   - status: `200`
     ```json
     {
         "id" : "id",
-        "userId" : "userId",
+        "user_id" : "user_id",
         "nickName" : "nickName",
         "user_photo" : "user_photo",
         "gender" : "gender",
@@ -305,15 +321,18 @@
 
 ### GET /codi
 - 옷차림
-- Parameters
+- Request
+  - Body
+    - user_id (string)
   - Header
     - Authorization (required) : Access Token
+
 - Response
   - status: `200`
     ```json
     {
         "id" : "id",
-        "userId" : "userId",
+        "user_id" : "user_id",
         "nickName" : "nickName",
         "user_photo" : "user_photo",
         "gender" : "gender",
@@ -343,15 +362,19 @@
 
 ### GET /auth
 - 인증
-- Parameters
+- Request
+  - Body
+    - user_id (string)
+    - nickName (string)
   - Header
     - Authorization (required) : Access Token
+
 - Response
   - status: `200`
     ```json
     {
         "id" : "id",
-        "userId" : "userId",
+        "user_id" : "user_id",
         "nickName" : "nickName",
         "user_photo" : "user_photo",
         "gender" : "gender",
@@ -382,24 +405,27 @@
 
 ### PUT /user_info
 - 비밀번호를 제외한 회원 정보 수정
-- Parameters
-  - Header
-    - Authorization (required) : Access Token
+- Request
   - Body
-    - id (string)
+    - user_id (string)
     - password (string)
     - nickName (string)
     - gender (integer)
     - location (string)
-    - user_photo (string)
+    - delete_posts (string)
+  - Header
+    - Authorization (required) : Access Token
+
 - Responses
   - status: `201`
     ```json
     {
-        "id" : "id",
+        "user_id" : "user_id",
+        "password" : "password",
         "nickName" : "nickName",
         "gender" : "gender",
         "location" : "location",
+        "delete_posts" : "delete_posts"
     }
     ```
   - status: `400`
@@ -429,12 +455,13 @@
 
 ### PUT /user_info/password
 - 비밀번호 수정
-- Parameters
+- Request
+  - Body
+    - user_id (string)
+    - password (string)
   - Header
     - Authorization (required) : Access Token
-  - Body
-    - id (string)
-    - password (string)
+
 - Responses
     - status: `201`
       ```json
@@ -463,11 +490,13 @@
 
 ### PUT /user_info/user_photo
 - 프로필 사진 변경
-- Parameters
+- Request
+  - Body
+    - user_id (string)
+    - user_photo (string)
   - Header
     - Authorization (required) : Access Token
-  - Body
-    - user_photo(string)
+
 - Responses
   - status: `201`
     ```json
@@ -503,34 +532,35 @@
 
 ### POST /post
 - 게시물 작성
-- Parameters
+- Request
+  - Body
+    - post_title (string)
+    - weather (string)
+    - wind (string)
+    - temp (string)
+    - xLocation (string)
+    - yLocation (string)
+    ​- post_photo (string)
+    - post_content (string)
+    - top_id (integer)
+    - ​bottom_id (integer)
   - Header
     - Authorization (required) : Access Token
-  - Body
-    * post_title (string)
-    * weather (string)
-    * wind (string)
-    * ​temp (string)
-    * ​xLocation (string)
-    * ​yLocation (string)
-    * ​photo (string)
-    * post_content (string)
-    * top_id (integer)
-    * ​bottom_id (integer)
+
 - Responses
   - status: `201`
     ```json
     {
         "id" : "id",
         "userId" : "userId",
-        "photo" : "photoImg",
+        "post_photo" : "post_photoImg",
         "post_title" : "post_title",
         "post_content" : "post_content",
         "weather" : "weather",
         "wind" : "wind",
         "temp" : "temp",
-        "topId" : "topId",
-        "bottomId" : "bottomId",
+        "top_id" : "top_id",
+        "bottom_id" : "bottom_id",
         "xLocation" : "xLocation",
         "yLocation" : "yLocation",
         "createdAt" : "createdAt",
@@ -558,20 +588,21 @@
 
 ### PUT /edit_post
 - 게시물 수정
-- Parameters
-  - Header
-    - Authorization (required) : Access Token
+- Request
   - Body
-    * post_title (string)
-    * weather (string)
-    * ​wind (string)
-    * ​temp (string)
-    * ​xLocation (string)
-    * ​yLocation (string)
-    * ​photo (string)
-    * ​post_content
-    * ​topId
-    * ​bottomId
+    - post_title (string)
+    - weather (string)
+    ​- wind (string)
+    - temp (string)
+    - ​xLocation (string)
+    ​- yLocation (string)
+    - post_​photo (string)
+    ​- post_content
+    ​- top_id
+    ​- bottom_id
+ - Header
+    - Authorization (required) : Access Token
+
 ​- Responses
   - status: `201`
     ```json
@@ -584,8 +615,8 @@
         "weather" : "weather",
         "wind" : "wind",
         "temp" : "temp",
-        "topId" : "topId",
-        "bottomId" : "bottomId",
+        "top_id" : "top_id",
+        "bottom_id" : "bottom_id",
         "xLocation" : "xLocation",
         "yLocation" : "yLocation",
         "createdAt" : "createdAt",
@@ -613,13 +644,17 @@
 
 ### DELETE /delete_post
 - 게시물 삭제
-- Parameters
+- Request
+  - Body
+    user_id(string)
   - Header
     - Authorization (required) : Access Token
+
 - Responses
   - status: `200`
     ```json
     {
+        "user_id" : "user_id",
         "post_id" : "post_id",   
         "post_photo" : "post_photo", 
         "post_content" : "post_content",
@@ -628,6 +663,7 @@
         "wind" : "wind",
         "temp" : "temp",
         "top_id" : "top_id",
+        "bottom_id" : "bottom_id",
         "xLocation" : "xLocation",
         "yLocation" : "yLocation"
     }
