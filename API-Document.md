@@ -219,7 +219,7 @@
     ```
 
 
-### GET /like
+### GET /bookmark
 - 즐겨찾기 누른 게시물
 - Parameters
   - Header
