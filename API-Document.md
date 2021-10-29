@@ -489,7 +489,7 @@
     }
     ```
 
-### PUT /user_info/password
+### PUT /user_info/editpassword
 - 비밀번호 수정
 - Request
   - Body
