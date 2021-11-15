@@ -1,7 +1,6 @@
 # 프로젝트 소개
 
 ## LOGO
-![LOGO](https://user-images.githubusercontent.com/72483407/141733920-cc280774-b9f6-4239-8d0a-da2b479a314f.png)
 
 ## About
 - 사용자 간의 사진 및 정보 공유를 통해 기상청의 부정확한 날씨 예보에 대비하는 어플리케이션.
