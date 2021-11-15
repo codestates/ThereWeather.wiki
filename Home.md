@@ -1,7 +1,6 @@
 # 프로젝트 소개
 
 ## LOGO
-![img6.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/49ada228-c14c-4c50-ac25-c52bee0412b1/img6.png)
 
 ## About
 - 사용자 간의 사진 및 정보 공유를 통해 기상청의 부정확한 날씨 예보에 대비하는 어플리케이션.
