@@ -1,6 +1,7 @@
 # 프로젝트 소개
 
 ## LOGO
+!(LOGO) (https://www.notion.so/17-ForReal-ThereWeather-5d3152dea3164e189fc3a7ae2093c166#72ba856d4b1d4b75ad3c19251daeb803)
 
 ## About
 - 사용자 간의 사진 및 정보 공유를 통해 기상청의 부정확한 날씨 예보에 대비하는 어플리케이션.
