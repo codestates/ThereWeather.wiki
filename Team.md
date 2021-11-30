@@ -4,7 +4,7 @@
 <summary>박경훈</summary>
 <div markdown="1">       
 
-* position:
+* position: Full-Stack
 * github ID: kingshuny 
 * stack:
 * Contributions
@@ -17,7 +17,7 @@
 <summary>이상아</summary>
 <div markdown="1">       
 
-* position:
+* position: Front-end
 * github ID: oldiepuppie
 * stack:
 * Contributions
@@ -31,7 +31,7 @@
 <summary>홍현정</summary>
 <div markdown="1">       
 
-* position:
+* position: Front-end
 * github ID: emily-hong
 * stack:
 * Contributions
@@ -44,7 +44,7 @@
 <summary>오선화</summary>
 <div markdown="1">       
 
-* position:
+* position: Full-Stack
 * github ID: xuanhee16
 * stack:
 * Contributions
